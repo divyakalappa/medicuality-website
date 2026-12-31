@@ -38,7 +38,6 @@ The NABH story now includes ten training focus areas drawn from Medicuality's pu
 
 ## V4 design refinement
 - Removed the founder portrait from the hero feature panel; it remains in the founder section.
-- Replaced the static hero panel with a timed 3D flip sequence for NABH, JCI, NABL, NQAS and Medicuality.
 - Switched the overall visual system to white and Apple-like light grey surfaces with charcoal typography and a restrained blue accent sampled from the official logo.
 - Enlarged the same official logo treatment in the header and footer; removed the footer inversion/filter so the logo remains its original blue in both places.
 - The original logo URL was confirmed from Medicuality's live homepage. External image loading still requires internet access.

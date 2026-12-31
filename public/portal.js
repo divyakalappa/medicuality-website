@@ -27,7 +27,7 @@ const standardCopy={
   nabh:'Build patient-centred systems, strengthen processes and prepare your organisation for NABH assessment.',
   nabl:'Strengthen laboratory quality management, technical competence and reliable testing processes for NABL readiness.',
   jci:'Align clinical and operational systems with internationally recognised quality and patient-safety practices.',
-  nqas:'Support public healthcare facilities in building measurable, people-centred quality systems and service standards.'
+
 };
 document.querySelectorAll('.standard-item').forEach(button=>button.addEventListener('click',()=>{
   document.querySelectorAll('.standard-item').forEach(item=>item.classList.remove('active'));

@@ -9,7 +9,6 @@ Research basis: current public Medicuality website pages (homepage, services, in
 | NABH consultant India; NABH accreditation consultant; NABH accreditation services; NABH 6th Edition | Homepage hero, Accreditation tiles, Services, FAQ | Find an expert / start accreditation |
 | NABL consultant; NABL accreditation for medical laboratories; ISO 15189; ISO/IEC 17025 | NABL tile, Accreditation section, Services, FAQ | Laboratory accreditation support |
 | JCI accreditation consulting; international healthcare accreditation | JCI tile, Accreditation section, FAQ | International standards support |
-| NQAS certification; National Quality Assurance Standards; public healthcare quality | NQAS tile, Accreditation section, FAQ | Public-sector facility quality |
 | Hospital accreditation consulting; healthcare quality consultant; hospital QMS | Homepage, Our approach, Services | Broad consultancy discovery |
 | Healthcare quality consultant Bangalore; NABH consultant Bangalore | Homepage, About, Locations/contact | Local provider discovery |
 
@@ -33,7 +32,6 @@ Research basis: current public Medicuality website pages (homepage, services, in
 | Blood centre accreditation; AYUSH hospital accreditation | About / Accreditation scope |
 | Nursing excellence; nursing quality; patient rights; patient safety | Training / Services / FAQ |
 | Digital healthcare accreditation; medical college quality accreditation; NAAC-related academic quality | About / relevant specialty scope |
-| District hospital NQAS; community health centre quality; primary health centre quality | NQAS tile / Accreditation details |
 
 ## Content and informational keywords
 

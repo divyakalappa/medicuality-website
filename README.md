@@ -45,7 +45,11 @@ npm start
 ## V3 visual refinements
 - Increased desktop navigation typography and adjusted header spacing.
 - Reworked the three-part ACCREDITATION / TRAINING / QUALITY signature into three separate editorial tiles.
-- Applied Apple blue to the NABH, JCI, NABL and NQAS headings in the accreditation section only.
 - Rebalanced the contact section into a responsive two-column composition with aligned, inset form fields.
 - Increased footer typography for improved legibility.
 - Reworked Insight cards with inset captions and safer text wrapping to prevent edge clipping.
+
+## V4 programme scope update
+- Removed the NQAS programme from the landing-page tiles, accreditation section, enquiry form and FAQ.
+- Removed NQAS keyword and structured-data references.
+- Rebalanced the remaining three programmes: two plus one centred on the landing hero, and three evenly spaced accreditation cards on wide screens.

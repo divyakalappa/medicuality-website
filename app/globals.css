@@ -586,15 +586,13 @@ h1,h2,h3,h4,p,a,button,input,select,textarea{font-family:inherit}
 
 
 /* V9 — equal visual scale across all four accreditation slides */
-.credential-slide.credential-nabl strong,
-.credential-slide.credential-nqas strong {
+.credential-slide.credential-nabl strong {
   font-size: clamp(100px,12vw,150px) !important;
   line-height: .88 !important;
   letter-spacing: -.085em !important;
   font-weight: 700 !important;
 }
-.credential-slide.credential-nabl small,
-.credential-slide.credential-nqas small {
+.credential-slide.credential-nabl small {
   max-width: 420px !important;
   width: 100%;
   font-size: 17px !important;
@@ -602,22 +600,18 @@ h1,h2,h3,h4,p,a,button,input,select,textarea{font-family:inherit}
   text-wrap: balance;
 }
 .credential-slide.credential-nabl strong { color:#315f83 !important; }
-.credential-slide.credential-nqas strong { color:#527b67 !important; }
+
 @media(max-width:800px) {
-  .credential-slide.credential-nabl strong,
-  .credential-slide.credential-nqas strong {
+  .credential-slide.credential-nabl strong {
     font-size:clamp(88px,16vw,120px) !important;
   }
-  .credential-slide.credential-nabl small,
-  .credential-slide.credential-nqas small { font-size:15px !important; }
+  .credential-slide.credential-nabl small { font-size:15px !important; }
 }
 @media(max-width:700px) {
-  .credential-slide.credential-nabl strong,
-  .credential-slide.credential-nqas strong {
+  .credential-slide.credential-nabl strong {
     font-size:clamp(78px,19vw,105px) !important;
   }
-  .credential-slide.credential-nabl small,
-  .credential-slide.credential-nqas small { font-size:13px !important; }
+  .credential-slide.credential-nabl small { font-size:13px !important; }
 }
 
 
@@ -2016,7 +2010,7 @@ footer { background:#f5f5f7 !important; }
 .accreditation-detail-grid .accreditation-nabh {--programme-accent:#2878c8;}
 .accreditation-detail-grid .accreditation-jci {--programme-accent:#747b9b;}
 .accreditation-detail-grid .accreditation-nabl {--programme-accent:#32829a;}
-.accreditation-detail-grid .accreditation-nqas {--programme-accent:#56846d;}
+
 .accreditation-detail-grid .accreditation-card:nth-child(1){animation-delay:.08s !important;}
 .accreditation-detail-grid .accreditation-card:nth-child(2){animation-delay:.2s !important;}
 .accreditation-detail-grid .accreditation-card:nth-child(3){animation-delay:.32s !important;}
@@ -2137,17 +2131,7 @@ footer { background:#f5f5f7 !important; }
 .accreditation-options li:nth-child(7){animation-delay:.78s}
 .accreditation-options li:nth-child(8){animation-delay:.86s}
 @keyframes programmeOptionReveal {to{opacity:1;transform:translateX(0);}}
-.nqas-domains {
-  display:flex;flex-wrap:wrap;gap:5px;margin-top:13px;
-}
-.nqas-domains b {
-  flex:0 0 100%;color:#39393f;font-size:10px;margin-bottom:2px;
-}
-.nqas-domains span {
-  padding:4px 7px;border-radius:999px;
-  color:#536d5d;background:#edf4ef;
-  font-size:9px;line-height:1.25;
-}
+
 .accreditation-detail-grid .accreditation-card-bottom {
   padding-top:14px;
   border-top:1px solid rgba(29,29,31,.08);
@@ -2312,7 +2296,7 @@ footer { background:#f5f5f7 !important; }
 .programme-nabh {--programme-accent:#2878c8;animation-delay:.08s;}
 .programme-jci {--programme-accent:#737a9b;animation-delay:.2s;}
 .programme-nabl {--programme-accent:#32829a;animation-delay:.32s;}
-.programme-nqas {--programme-accent:#56846d;animation-delay:.44s;}
+
 @keyframes programmeTileEntrance {from{opacity:0;transform:translateY(22px) scale(.975);filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
 .hero-programme-tile::before {
   content:"";position:absolute;width:190px;height:190px;right:-105px;top:-112px;
@@ -3227,4 +3211,46 @@ footer { background:#f5f5f7 !important; }
   .insight-grid {grid-template-columns:minmax(0,1fr) !important;}
   .insight-art {min-height:190px !important;}
   .insight-art b {font-size:27px !important;}
+}
+
+
+/* V4 — balanced three-programme layout after removing the public-health programme. */
+@media(min-width:1100px) {
+  .hero-visual .hero-accreditation-tiles {
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    align-items:stretch !important;
+  }
+  .hero-visual .hero-programme-tile:nth-child(3) {
+    grid-column:1 / -1 !important;
+    width:calc(50% - 8px) !important;
+    justify-self:center !important;
+  }
+  #standards .accreditation-detail-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+    max-width:1440px !important;
+    margin-inline:auto !important;
+    gap:clamp(14px,1.6vw,24px) !important;
+  }
+  #standards .accreditation-detail-grid .accreditation-card {
+    min-height:430px !important;
+    padding:clamp(20px,2vw,30px) !important;
+  }
+}
+@media(min-width:761px) and (max-width:1099px) {
+  #standards .accreditation-detail-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+}
+@media(max-width:760px) {
+  .hero-visual .hero-accreditation-tiles {
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+  .hero-visual .hero-programme-tile:nth-child(3) {
+    grid-column:auto !important;
+    width:100% !important;
+    justify-self:stretch !important;
+  }
+  #standards .accreditation-detail-grid {
+    grid-template-columns:minmax(0,1fr) !important;
+  }
 }
