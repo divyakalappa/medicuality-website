@@ -61,3 +61,21 @@ npm start
 - Updated logo, founder, book-cover and video references to local `/assets/...` paths.
 - Set the supplied `homepage-video-poster.jpeg` as the video poster and the local `og-home.png` as the social preview image.
 - NQAS remains removed from the portal.
+
+
+## V6 — Apple-inspired visual refinement
+- Removed the top ACCREDITATION / TRAINING / QUALITY banner and placed the three service labels directly beneath the hero headline in Apple blue.
+- Reworked NABH, JCI and NABL landing cards into translucent liquid-glass-inspired panels.
+- Increased the Medicuality partner signature, wordmark and logo while retaining the logo float/glow and wordmark shine animations.
+- Stabilised book-card typography and layout to prevent overlapping or scrambled text.
+- Added an explicit Back to Top handler and a valid `#top` target.
+
+
+## V8 — typography and alignment corrections
+- Updated the accreditation section to three pathways / three programmes.
+- Removed numeric labels from all four service tiles and increased service heading typography.
+- Set the practical journey heading on one line at desktop sizes.
+- Removed numeric indices from insight artwork and centred the statements.
+- Enlarged landing accreditation tiles and expanded the partner signature banner.
+- Restored a visible Medicuality wordmark with a non-clipping animated blue highlight.
+- Rebuilt the books heading typography as static, spacious editorial text to eliminate the overlapping/scribbled appearance.

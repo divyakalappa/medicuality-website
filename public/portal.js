@@ -177,3 +177,21 @@ const nabhStage=document.querySelector('.nabh-stage');if(nabhStage){const stageO
     if (window.location.hash) scrollToHash(window.location.hash, false);
   });
 })();
+
+
+/* V6 — make Back to Top reliable even when other anchor handlers are active. */
+(() => {
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href="#top"]');
+    if (!link) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    });
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }, true);
+})();
