@@ -40,3 +40,12 @@ npm start
 - Homepage outputs Organization, ProfessionalService, WebSite and FAQPage JSON-LD.
 - Next.js generates `/sitemap.xml` and `/robots.txt`.
 - Metadata keywords are relevance hints; rankings depend on crawlability, content quality, competition, technical performance and external authority.
+
+
+## V3 visual refinements
+- Increased desktop navigation typography and adjusted header spacing.
+- Reworked the three-part ACCREDITATION / TRAINING / QUALITY signature into three separate editorial tiles.
+- Applied Apple blue to the NABH, JCI, NABL and NQAS headings in the accreditation section only.
+- Rebalanced the contact section into a responsive two-column composition with aligned, inset form fields.
+- Increased footer typography for improved legibility.
+- Reworked Insight cards with inset captions and safer text wrapping to prevent edge clipping.

@@ -2927,3 +2927,304 @@ footer { background:#f5f5f7 !important; }
   font-size:clamp(14px,1vw,16px);
   line-height:1.65;
 }
+
+
+/* V3 — refined typography, programme emphasis, contact form and card clipping fixes */
+
+/* 1. Navigation: increase legibility while preserving the restrained Apple-style header. */
+.site-header {
+  min-height:92px !important;
+  height:92px !important;
+  padding-inline:clamp(28px,6.2vw,112px) !important;
+}
+.main-nav {
+  gap:clamp(20px,2.15vw,36px) !important;
+  font-size:clamp(16px,1.16vw,20px) !important;
+  line-height:1.25 !important;
+  color:#424245 !important;
+}
+.main-nav > a:not(.nav-cta) {
+  white-space:nowrap !important;
+  padding-block:10px !important;
+}
+.main-nav .nav-cta {
+  font-size:clamp(16px,1.12vw,19px) !important;
+  padding:18px 27px !important;
+  border-radius:8px !important;
+}
+@media(max-width:1100px) {
+  .site-header {height:82px !important;min-height:82px !important;padding-inline:4.5% !important;}
+  .main-nav {gap:15px !important;font-size:15px !important;}
+  .main-nav .nav-cta {padding:15px 18px !important;font-size:15px !important;}
+}
+
+/* 2. Replace the single capsule treatment with three distinct, calm editorial tiles. */
+.hero-pillars {
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  gap:clamp(12px,1.35vw,20px) !important;
+  align-items:stretch !important;
+  padding:0 !important;
+  margin:clamp(8px,1vw,16px) 0 clamp(20px,2vw,30px) !important;
+  border:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+}
+.hero-pillars:before {display:none !important;}
+.hero-pillars .hero-pillar {
+  min-height:clamp(88px,7.3vw,112px) !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  padding:clamp(16px,1.6vw,25px) 12px !important;
+  border:1px solid rgba(29,29,31,.065) !important;
+  border-radius:20px !important;
+  background:linear-gradient(145deg,#fff 0%,#fbfbfd 100%) !important;
+  box-shadow:0 8px 28px rgba(29,29,31,.035) !important;
+  overflow:visible !important;
+}
+.hero-pillars .hero-pillar:after {
+  content:"";
+  position:absolute;
+  left:22%;
+  right:22%;
+  bottom:0;
+  height:3px;
+  border-radius:3px 3px 0 0;
+  background:#0071e3;
+  opacity:.8;
+}
+.hero-pillars .hero-pillar:nth-child(2):after {background:#5b6b86;}
+.hero-pillars .hero-pillar:nth-child(3):after {background:#4e8a72;}
+.hero-pillars .pillar-label {
+  display:block !important;
+  width:auto !important;
+  max-width:100% !important;
+  text-align:center !important;
+  font-size:clamp(23px,2.15vw,34px) !important;
+  font-weight:700 !important;
+  letter-spacing:-.055em !important;
+  line-height:1.06 !important;
+  white-space:normal !important;
+  color:#1d1d1f !important;
+  -webkit-text-fill-color:#1d1d1f !important;
+  background:none !important;
+  animation:none !important;
+  filter:none !important;
+}
+@media(max-width:700px) {
+  .hero-pillars {grid-template-columns:1fr !important;gap:10px !important;}
+  .hero-pillars .hero-pillar {min-height:68px !important;padding:14px !important;}
+  .hero-pillars .pillar-label {font-size:25px !important;}
+}
+
+/* 3. Accreditation programme names: Apple blue, descriptions remain neutral. */
+#standards .accreditation-card h3 {
+  color:#0071e3 !important;
+  -webkit-text-fill-color:#0071e3 !important;
+}
+#standards .accreditation-card h3 em,
+#standards .accreditation-card h3 span {
+  color:#0071e3 !important;
+  -webkit-text-fill-color:#0071e3 !important;
+}
+#standards .accreditation-card > p:not(.accreditation-kicker),
+#standards .accreditation-card li {
+  color:#6e6e73 !important;
+}
+
+/* 4. Contact section: align the headline and form as a deliberate two-column composition. */
+.contact-section {
+  display:grid !important;
+  grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr) !important;
+  align-items:start !important;
+  gap:clamp(36px,6vw,88px) !important;
+  padding:clamp(78px,8vw,120px) clamp(28px,7vw,112px) !important;
+}
+.contact-section .contact-top {
+  max-width:560px !important;
+  min-width:0 !important;
+  position:sticky;
+  top:125px;
+}
+.contact-section .contact-top h2 {
+  max-width:560px !important;
+  font-size:clamp(54px,6.2vw,84px) !important;
+  line-height:.99 !important;
+  letter-spacing:-.075em !important;
+  margin:20px 0 24px !important;
+  overflow:visible !important;
+}
+.contact-section .contact-top > p:not(.eyebrow) {
+  max-width:440px !important;
+  font-size:clamp(16px,1.15vw,18px) !important;
+  line-height:1.65 !important;
+}
+.contact-section .contact-form {
+  width:100% !important;
+  min-width:0 !important;
+  padding:clamp(22px,2.5vw,36px) !important;
+  margin:0 !important;
+  border:1px solid rgba(255,255,255,.16) !important;
+  border-radius:24px !important;
+  background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025)) !important;
+  box-sizing:border-box !important;
+}
+.contact-section .contact-form .form-row {
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:18px !important;
+  margin:0 !important;
+}
+.contact-section .contact-form label {
+  display:block !important;
+  min-width:0 !important;
+  margin:0 0 19px !important;
+  font-size:13px !important;
+  line-height:1.4 !important;
+  letter-spacing:0 !important;
+}
+.contact-section .contact-form input,
+.contact-section .contact-form select,
+.contact-section .contact-form textarea {
+  display:block !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:52px !important;
+  margin-top:8px !important;
+  padding:13px 15px !important;
+  border:1px solid rgba(255,255,255,.2) !important;
+  border-radius:12px !important;
+  background:#29292c !important;
+  color:#fff !important;
+  font-size:16px !important;
+  line-height:1.4 !important;
+  box-sizing:border-box !important;
+  outline:none !important;
+}
+.contact-section .contact-form textarea {
+  min-height:112px !important;
+  resize:vertical !important;
+}
+.contact-section .contact-form input::placeholder,
+.contact-section .contact-form textarea::placeholder {
+  color:rgba(255,255,255,.58) !important;
+}
+.contact-section .contact-form input:focus,
+.contact-section .contact-form select:focus,
+.contact-section .contact-form textarea:focus {
+  border-color:#72b8f5 !important;
+  box-shadow:0 0 0 3px rgba(0,113,227,.2) !important;
+}
+.contact-section .contact-form .form-submit {
+  display:flex !important;
+  align-items:center !important;
+  flex-wrap:wrap !important;
+  gap:16px !important;
+  margin-top:8px !important;
+}
+.contact-section .contact-form .form-submit small {
+  max-width:260px !important;
+  color:rgba(255,255,255,.68) !important;
+  font-size:12px !important;
+  line-height:1.5 !important;
+}
+@media(max-width:900px) {
+  .contact-section {
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:34px !important;
+  }
+  .contact-section .contact-top {position:static !important;max-width:720px !important;}
+}
+@media(max-width:580px) {
+  .contact-section .contact-form .form-row {
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:0 !important;
+  }
+  .contact-section .contact-form {padding:20px !important;}
+  .contact-section .contact-top h2 {font-size:clamp(48px,12vw,66px) !important;}
+}
+
+/* 5. Footer: increase the logo-adjacent copy, navigation, contact and location text. */
+.footer {
+  padding:clamp(58px,6vw,82px) clamp(24px,6vw,96px) 26px !important;
+}
+.footer-brand p {
+  max-width:330px !important;
+  font-size:14px !important;
+  line-height:1.8 !important;
+  margin:24px 0 !important;
+}
+.footer-email {
+  font-size:14px !important;
+  line-height:1.5 !important;
+}
+.footer-col {
+  gap:14px !important;
+  font-size:14px !important;
+  line-height:1.55 !important;
+}
+.footer-col > span {
+  font-size:10px !important;
+  letter-spacing:.16em !important;
+  margin-bottom:8px !important;
+}
+.footer-col p {font-size:14px !important;line-height:1.75 !important;}
+.footer-bottom {
+  font-size:11px !important;
+  line-height:1.6 !important;
+  letter-spacing:.07em !important;
+}
+@media(max-width:760px) {
+  .footer-main {grid-template-columns:1fr 1fr !important;gap:32px 24px !important;}
+  .footer-brand {grid-column:1/-1 !important;}
+  .footer-brand p,.footer-col,.footer-col p,.footer-email {font-size:14px !important;}
+}
+
+/* 6. Insight cards: inset the captions and keep the full caption/arrow inside the card. */
+.insight-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  gap:clamp(16px,2vw,28px) !important;
+  overflow:visible !important;
+}
+.insight-card {
+  display:flex !important;
+  flex-direction:column !important;
+  min-width:0 !important;
+  border-radius:24px !important;
+  overflow:hidden !important;
+  text-decoration:none !important;
+}
+.insight-art {
+  min-height:clamp(190px,15vw,245px) !important;
+  height:auto !important;
+  padding:clamp(22px,2vw,30px) !important;
+  box-sizing:border-box !important;
+}
+.insight-art > span {font-size:11px !important;letter-spacing:.16em !important;}
+.insight-art b {
+  font-size:clamp(23px,2vw,31px) !important;
+  line-height:1.08 !important;
+  max-width:78% !important;
+  overflow-wrap:normal !important;
+}
+.insight-art i {font-size:clamp(90px,9vw,135px) !important;right:16px !important;bottom:-18px !important;}
+.insight-card > p {
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:12px !important;
+  width:100% !important;
+  box-sizing:border-box !important;
+  padding:15px 22px 18px !important;
+  margin:0 !important;
+  font-size:14px !important;
+  line-height:1.4 !important;
+  overflow:visible !important;
+}
+.insight-card > p span {flex:0 0 auto !important;}
+@media(max-width:760px) {
+  .insight-grid {grid-template-columns:minmax(0,1fr) !important;}
+  .insight-art {min-height:190px !important;}
+  .insight-art b {font-size:27px !important;}
+}
