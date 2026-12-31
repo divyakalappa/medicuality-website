@@ -53,3 +53,11 @@ npm start
 - Removed the NQAS programme from the landing-page tiles, accreditation section, enquiry form and FAQ.
 - Removed NQAS keyword and structured-data references.
 - Rebalanced the remaining three programmes: two plus one centred on the landing hero, and three evenly spaced accreditation cards on wide screens.
+
+
+## V5 — local brand and media assets
+- Copied the supplied Medicuality brand assets into `public/assets/images/`, including logo, founder portrait, book covers, resource illustrations, reels and social graphics.
+- Copied the supplied homepage video into `public/assets/videos/homepage-video.mp4`.
+- Updated logo, founder, book-cover and video references to local `/assets/...` paths.
+- Set the supplied `homepage-video-poster.jpeg` as the video poster and the local `og-home.png` as the social preview image.
+- NQAS remains removed from the portal.

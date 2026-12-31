@@ -52,7 +52,7 @@ const structuredData = [
     "@id": "https://www.medicuality.com/#organization",
     "name": "Medicuality Healthcare Services",
     "url": "https://www.medicuality.com/",
-    "logo": "https://www.medicuality.com/logo.png",
+    "logo": "/assets/images/logo.png",
     "email": "savitha@medicuality.in",
     "telephone": "+91 98869 98046",
     "description": "Healthcare quality consulting, accreditation readiness, training and implementation handholding for hospitals, clinics and laboratories.",
